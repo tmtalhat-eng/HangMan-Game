@@ -1,0 +1,9 @@
+# Compiled files
+*.exe
+HangmanGame
+
+# Runtime score data
+hangman_score.txt
+
+# IDE settings
+.vscode/
